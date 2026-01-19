@@ -1,0 +1,1219 @@
+****** OPTIONS ******
+version: 1
+walls:
+  - - 0
+    - 0
+    - 0
+  - - 21
+    - 21
+    - 2
+chirality: true
+visibilityRange: 2
+colors:
+  L: 16711680
+  O: 16753920
+dimension: 2
+
+****** INITIAL CONFIGURATIONS ******
+.....................
+.WWWWWWWWWWWWWWWWWWW.
+.W.................W.
+.W.................W.
+.W.................W.
+.W.................W.
+.W........L........W.
+.W.......L.........W.
+.W........L........W.
+.W.................W.
+.W........O........W.
+.W.................W.
+.W.................W.
+.W.................W.
+.W.................W.
+.W.................W.
+.W.................W.
+.W.................W.
+.W.................W.
+.WWWWWWWWWWWWWWWWWWW.
+.....................
+
+****** RULES ******
+@alias X {.,W,O,L}
+
+
+# New rule: 108
+ 
+  L  
+ O.. 
+..L.. -> front, L
+ ... 
+  .  
+
+# New rule: 113
+ 
+  L  
+ ..O 
+..L.. -> right, L
+ ... 
+  .  
+
+# New rule: 120
+ 
+  L  
+ ... 
+XOL.. -> front, L
+ ... 
+  .  
+
+# New rule: 151
+ 
+  .  
+ L.. 
+..L.. -> left, L
+ ... 
+  .  
+
+# New rule: 154
+ 
+  O  
+ L.. 
+..L.. -> back, L
+ ... 
+  .  
+
+# New rule: 158
+ 
+  X  
+ LO. 
+..L.. -> back, L
+ ... 
+  .  
+
+# New rule: 167
+ 
+  .  
+ L.. 
+O.L.. -> left, L
+ ... 
+  .  
+
+# New rule: 168
+ 
+  .  
+ L.. 
+XOL.. -> front, L
+ ... 
+  .  
+
+# New rule: 187
+ 
+  .  
+ L.. 
+..L.. -> left, L
+ .O. 
+  X  
+
+# New rule: 203
+ 
+  X  
+ OL. 
+..L.. -> left, L
+ ... 
+  .  
+
+# New rule: 204
+ 
+  X  
+ .LO 
+..L.. -> front, L
+ ... 
+  .  
+
+# New rule: 216
+ 
+  X  
+ .L. 
+..LOX -> front, L
+ ... 
+  .  
+
+# New rule: 240
+ 
+  L  
+ L.O 
+..L.. -> front, L
+ ... 
+  .  
+
+# New rule: 248
+ 
+  L  
+ L.. 
+XOL.. -> front, L
+ ... 
+  .  
+
+# New rule: 254
+ 
+  L  
+ L.. 
+..LOX -> back, L
+ ... 
+  .  
+
+# New rule: 257
+ 
+  L  
+ L.. 
+..L.O -> right, L
+ ... 
+  .  
+
+# New rule: 261
+ 
+  L  
+ L.. 
+..L.. -> right, L
+ O.. 
+  .  
+
+# New rule: 265
+ 
+  L  
+ L.. 
+..L.. -> right, L
+ .O. 
+  X  
+
+# New rule: 269
+ 
+  L  
+ L.. 
+..L.. -> right, L
+ ..O 
+  .  
+
+# New rule: 273
+ 
+  L  
+ L.. 
+..L.. -> right, L
+ ... 
+  O  
+
+# New rule: 279
+ 
+  L  
+ O.L 
+..L.. -> left, L
+ ... 
+  .  
+
+# New rule: 282
+ 
+  L  
+ ..L 
+O.L.. -> back, L
+ ... 
+  .  
+
+# New rule: 299
+ 
+  L  
+ ..L 
+..L.. -> left, L
+ O.. 
+  .  
+
+# New rule: 303
+ 
+  L  
+ ..L 
+..L.. -> left, L
+ .O. 
+  X  
+
+# New rule: 307
+ 
+  L  
+ ..L 
+..L.. -> left, L
+ ..O 
+  .  
+
+# New rule: 311
+ 
+  L  
+ ..L 
+..L.. -> left, L
+ ... 
+  O  
+
+# New rule: 420
+ 
+  L  
+ ... 
+..L.. -> front, L
+ L.. 
+  .  
+
+# New rule: 424
+ 
+  L  
+ O.. 
+..L.. -> front, L
+ L.. 
+  .  
+
+# New rule: 499
+ 
+  L  
+ ... 
+..L.. -> left, L
+ ..L 
+  .  
+
+# New rule: 506
+ 
+  L  
+ ..O 
+..L.. -> back, L
+ ..L 
+  .  
+
+# New rule: 554
+ 
+  X  
+ LLO 
+..L.. -> back, L
+ ... 
+  .  
+
+# New rule: 558
+ 
+  X  
+ LL. 
+O.L.. -> back, L
+ ... 
+  .  
+
+# New rule: 561
+ 
+  X  
+ LL. 
+XOL.. -> right, L
+ ... 
+  .  
+
+# New rule: 566
+ 
+  X  
+ LL. 
+..LOX -> back, L
+ ... 
+  .  
+
+# New rule: 570
+ 
+  X  
+ LL. 
+..L.O -> back, L
+ ... 
+  .  
+
+# New rule: 574
+ 
+  X  
+ LL. 
+..L.. -> back, L
+ O.. 
+  .  
+
+# New rule: 577
+ 
+  X  
+ LL. 
+..L.. -> right, L
+ .O. 
+  X  
+
+# New rule: 582
+ 
+  X  
+ LL. 
+..L.. -> back, L
+ ..O 
+  .  
+
+# New rule: 586
+ 
+  X  
+ LL. 
+..L.. -> back, L
+ ... 
+  O  
+
+# New rule: 591
+ 
+  O  
+ L.L 
+..L.. -> left, L
+ ... 
+  .  
+
+# New rule: 593
+ 
+  X  
+ LOL 
+..L.. -> right, L
+ ... 
+  .  
+
+# New rule: 596
+ 
+  .  
+ L.L 
+O.L.. -> front, L
+ ... 
+  .  
+
+# New rule: 608
+ 
+  .  
+ L.L 
+..L.O -> front, L
+ ... 
+  .  
+
+# New rule: 628
+ 
+  O  
+ L.. 
+XLL.. -> front, L
+ ... 
+  .  
+
+# New rule: 635
+ 
+  X  
+ LO. 
+XLL.. -> left, L
+ ... 
+  .  
+
+# New rule: 636
+ 
+  .  
+ L.O 
+XLL.. -> front, L
+ ... 
+  .  
+
+# New rule: 640
+ 
+  .  
+ L.. 
+XLLOX -> front, L
+ ... 
+  .  
+
+# New rule: 644
+ 
+  .  
+ L.. 
+XLL.O -> front, L
+ ... 
+  .  
+
+# New rule: 656
+ 
+  .  
+ L.. 
+XLL.. -> front, L
+ ..O 
+  .  
+
+# New rule: 703
+ 
+  .  
+ L.. 
+..LLX -> left, L
+ ... 
+  O  
+
+# New rule: 705
+ 
+  .  
+ L.. 
+..L.. -> right, L
+ .L. 
+  X  
+
+# New rule: 741
+ 
+  .  
+ L.. 
+..L.. -> right, L
+ .LO 
+  X  
+
+# New rule: 766
+ 
+  X  
+ OL. 
+XLL.. -> back, L
+ ... 
+  .  
+
+# New rule: 771
+ 
+  X  
+ .LO 
+XLL.. -> left, L
+ ... 
+  .  
+
+# New rule: 783
+ 
+  X  
+ .L. 
+XLL.. -> left, L
+ O.. 
+  .  
+
+# New rule: 787
+ 
+  X  
+ .L. 
+XLL.. -> left, L
+ .O. 
+  X  
+
+# New rule: 791
+ 
+  X  
+ .L. 
+XLL.. -> left, L
+ ..O 
+  .  
+
+# New rule: 795
+ 
+  X  
+ .L. 
+XLL.. -> left, L
+ ... 
+  O  
+
+# New rule: 810
+ 
+  X  
+ .L. 
+XOL.. -> back, L
+ .L. 
+  X  
+
+# Existing rule: 0
+ 
+  X  
+ .LW 
+XLLWX -> left, L
+ ..W 
+  .  
+
+# Existing rule: 1
+ 
+  X  
+ .LW 
+XLLWX -> left, L
+ ..W 
+  W  
+
+# Existing rule: 2
+ 
+  .  
+ ..W 
+..LWX -> left, L
+ LLW 
+  X  
+
+# Existing rule: 3
+ 
+  W  
+ ..W 
+..LWX -> left, L
+ LLW 
+  X  
+
+# Existing rule: 4
+ 
+  X  
+ WWW 
+..LWX -> left, L
+ LLW 
+  X  
+
+# Existing rule: 5
+ 
+  X  
+ WWW 
+..L.W -> left, L
+ LL. 
+  X  
+
+# Existing rule: 6
+ 
+  .  
+ ..L 
+..LLX -> left, L
+ ... 
+  .  
+
+# Existing rule: 7
+ 
+  W  
+ ..L 
+..LLX -> left, L
+ ... 
+  .  
+
+# Existing rule: 8
+ 
+  .  
+ ..L 
+..LLX -> left, L
+ ... 
+  W  
+
+# Existing rule: 9
+ 
+  W  
+ ..L 
+..LLX -> left, L
+ ... 
+  W  
+
+# Existing rule: 10
+ 
+  X  
+ .L. 
+XLL.W -> left, L
+ ... 
+  .  
+
+# Existing rule: 11
+ 
+  X  
+ .L. 
+XLL.W -> left, L
+ ... 
+  W  
+
+# Existing rule: 12
+ 
+  .  
+ ... 
+..L.W -> left, L
+ LL. 
+  X  
+
+# Existing rule: 13
+ 
+  W  
+ ... 
+..L.W -> left, L
+ LL. 
+  X  
+
+# Existing rule: 14
+ 
+  X  
+ .L. 
+XLL.. -> left, L
+ ... 
+  .  
+
+# Existing rule: 15
+ 
+  X  
+ .L. 
+XLL.. -> left, L
+ ... 
+  W  
+
+# Existing rule: 16
+ 
+  .  
+ ... 
+..L.. -> left, L
+ LL. 
+  X  
+
+# Existing rule: 17
+ 
+  W  
+ ... 
+..L.. -> left, L
+ LL. 
+  X  
+
+# Existing rule: 18
+ 
+  X  
+ WWW 
+..L.. -> left, L
+ LL. 
+  X  
+
+# Existing rule: 19
+ 
+  .  
+ ..L 
+W.LLX -> left, L
+ ... 
+  .  
+
+# Existing rule: 20
+ 
+  .  
+ ..L 
+W.LLX -> left, L
+ ... 
+  W  
+
+# Existing rule: 21
+ 
+  .  
+ W.L 
+XWLLX -> back, L
+ W.. 
+  .  
+
+# Existing rule: 22
+ 
+  W  
+ W.L 
+XWLLX -> back, L
+ W.. 
+  .  
+
+# Existing rule: 23
+ 
+  .  
+ W.L 
+XWLLX -> back, L
+ W.. 
+  W  
+
+# Existing rule: 24
+ 
+  W  
+ W.L 
+XWLLX -> back, L
+ W.. 
+  W  
+
+# Existing rule: 25
+ 
+  X  
+ WL. 
+XWL.. -> right, L
+ W.. 
+  .  
+
+# Existing rule: 26
+ 
+  X  
+ WL. 
+XWL.W -> right, L
+ W.. 
+  .  
+
+# Existing rule: 27
+ 
+  X  
+ WL. 
+XWL.. -> right, L
+ W.. 
+  W  
+
+# Existing rule: 28
+ 
+  X  
+ WL. 
+XWL.W -> right, L
+ W.. 
+  W  
+
+# Existing rule: 29
+ 
+  X  
+ WL. 
+XWL.. -> right, L
+ WWW 
+  X  
+
+# Existing rule: 30
+ 
+  .  
+ W.L 
+XWL.. -> right, L
+ W.L 
+  .  
+
+# Existing rule: 31
+ 
+  W  
+ W.L 
+XWL.. -> right, L
+ W.L 
+  .  
+
+# Existing rule: 32
+ 
+  .  
+ W.L 
+XWL.. -> right, L
+ W.L 
+  W  
+
+# Existing rule: 33
+ 
+  W  
+ W.L 
+XWL.. -> right, L
+ W.L 
+  W  
+
+# Existing rule: 34
+ 
+  .  
+ ..L 
+..L.. -> right, L
+ ..L 
+  .  
+
+# Existing rule: 35
+ 
+  W  
+ ..L 
+..L.. -> right, L
+ ..L 
+  .  
+
+# Existing rule: 36
+ 
+  .  
+ ..L 
+W.L.. -> right, L
+ ..L 
+  .  
+
+# Existing rule: 37
+ 
+  W  
+ ..L 
+W.L.. -> right, L
+ ..L 
+  .  
+
+# Existing rule: 38
+ 
+  .  
+ ..L 
+..L.. -> right, L
+ ..L 
+  W  
+
+# Existing rule: 39
+ 
+  W  
+ ..L 
+..L.. -> right, L
+ ..L 
+  W  
+
+# Existing rule: 40
+ 
+  .  
+ ..L 
+W.L.. -> right, L
+ ..L 
+  W  
+
+# Existing rule: 41
+ 
+  W  
+ ..L 
+W.L.. -> right, L
+ ..L 
+  W  
+
+# Existing rule: 42
+ 
+  L  
+ L.. 
+..L.. -> right, L
+ ... 
+  .  
+
+# Existing rule: 43
+ 
+  L  
+ L.. 
+W.L.. -> right, L
+ ... 
+  .  
+
+# Existing rule: 44
+ 
+  L  
+ L.. 
+..L.W -> right, L
+ ... 
+  .  
+
+# Existing rule: 45
+ 
+  L  
+ L.. 
+W.L.W -> right, L
+ ... 
+  .  
+
+# Existing rule: 46
+ 
+  L  
+ L.. 
+..L.. -> right, L
+ ... 
+  W  
+
+# Existing rule: 47
+ 
+  L  
+ L.. 
+W.L.. -> right, L
+ ... 
+  W  
+
+# Existing rule: 48
+ 
+  L  
+ L.. 
+..L.W -> right, L
+ ... 
+  W  
+
+# Existing rule: 49
+ 
+  L  
+ L.. 
+W.L.W -> right, L
+ ... 
+  W  
+
+# Existing rule: 50
+ 
+  L  
+ L.. 
+..L.. -> right, L
+ WWW 
+  X  
+
+# Existing rule: 51
+ 
+  L  
+ L.. 
+W.L.. -> right, L
+ WWW 
+  X  
+
+# Existing rule: 52
+ 
+  L  
+ L.. 
+..L.W -> right, L
+ WWW 
+  X  
+
+# Existing rule: 53
+ 
+  L  
+ L.. 
+W.L.W -> right, L
+ WWW 
+  X  
+
+# Existing rule: 54
+ 
+  X  
+ WWW 
+..L.. -> right, L
+ L.. 
+  L  
+
+# Existing rule: 55
+ 
+  X  
+ WWW 
+W.L.. -> right, L
+ L.. 
+  L  
+
+# Existing rule: 56
+ 
+  X  
+ WWW 
+..L.W -> right, L
+ L.. 
+  L  
+
+# Existing rule: 57
+ 
+  X  
+ WWW 
+W.L.W -> right, L
+ L.. 
+  L  
+
+# Existing rule: 58
+ 
+  .  
+ ... 
+..L.. -> right, L
+ L.. 
+  L  
+
+# Existing rule: 59
+ 
+  W  
+ ... 
+..L.. -> right, L
+ L.. 
+  L  
+
+# Existing rule: 60
+ 
+  .  
+ ... 
+W.L.. -> right, L
+ L.. 
+  L  
+
+# Existing rule: 61
+ 
+  W  
+ ... 
+W.L.. -> right, L
+ L.. 
+  L  
+
+# Existing rule: 62
+ 
+  .  
+ ... 
+..L.W -> right, L
+ L.. 
+  L  
+
+# Existing rule: 63
+ 
+  W  
+ ... 
+..L.W -> right, L
+ L.. 
+  L  
+
+# Existing rule: 64
+ 
+  .  
+ ... 
+W.L.W -> right, L
+ L.. 
+  L  
+
+# Existing rule: 65
+ 
+  W  
+ ... 
+W.L.W -> right, L
+ L.. 
+  L  
+
+# Existing rule: 66
+ 
+  .  
+ ..L 
+..L.W -> back, L
+ ..L 
+  .  
+
+# Existing rule: 67
+ 
+  W  
+ ..L 
+..L.W -> back, L
+ ..L 
+  .  
+
+# Existing rule: 68
+ 
+  .  
+ ..L 
+W.L.W -> back, L
+ ..L 
+  .  
+
+# Existing rule: 69
+ 
+  W  
+ ..L 
+W.L.W -> back, L
+ ..L 
+  .  
+
+# Existing rule: 70
+ 
+  L  
+ L.W 
+..LWX -> idle, L
+ ..W 
+  .  
+
+# Existing rule: 71
+ 
+  L  
+ L.W 
+..LWX -> idle, L
+ ..W 
+  W  
+
+# Existing rule: 72
+ 
+  .  
+ ..W 
+..LWX -> back, L
+ L.W 
+  L  
+
+# Existing rule: 73
+ 
+  W  
+ ..W 
+..LWX -> back, L
+ L.W 
+  L  
+
+# Existing rule: 74
+ 
+  .  
+ ..W 
+W.LWX -> back, L
+ L.W 
+  L  
+
+# Existing rule: 75
+ 
+  W  
+ ..W 
+W.LWX -> back, L
+ L.W 
+  L  
+
+# Existing rule: 76
+ 
+  X  
+ WWW 
+..LWX -> back, L
+ L.W 
+  L  
+
+# Existing rule: 77
+ 
+  X  
+ WWW 
+W.LWX -> back, L
+ L.W 
+  L  
+
+# Existing rule: 78
+ 
+  L  
+ L.W 
+..LWX -> left, L
+ WWW 
+  X  
+
+# Existing rule: 79
+ 
+  .  
+ ..L 
+..L.W -> front, L
+ ..L 
+  W  
+
+# Existing rule: 80
+ 
+  .  
+ ..L 
+W.L.W -> front, L
+ ..L 
+  W  
+
+# Existing rule: 81
+ 
+  W  
+ L.. 
+W.L.. -> back, L
+ L.. 
+  W  
+
+# Existing rule: 82
+ 
+  W  
+ L.. 
+W.L.W -> back, L
+ L.. 
+  W  
+
+# Existing rule: 85
+ 
+  X  
+ WWW 
+W.LWX -> left, L
+ .LW 
+  X  
+
+# Existing rule: 86
+ 
+  .  
+ L.W 
+W.LWX -> front, L
+ L.W 
+  .  
+
+# Existing rule: 87
+ 
+  .  
+ L.W 
+W.LWX -> front, L
+ L.W 
+  W  
+
+# Existing rule: 88
+ 
+  .  
+ W.L 
+XWL.W -> front, L
+ W.L 
+  W  
+
+# Existing rule: 89
+ 
+  X  
+ LLW 
+W.LWX -> left, L
+ WWW 
+  X  
+
